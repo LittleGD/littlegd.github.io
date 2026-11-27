@@ -1,6 +1,6 @@
 # Normas de seguridad infantil de Mossoming
 
-Fecha de entrada en vigor: 9 de noviembre de 2026
+Fecha de entrada en vigor: 27 de noviembre de 2026
 
 Estas son las normas que sigue Mossoming: el club de Moss (la "app") para prevenir el abuso y la explotación sexual infantil (CSAE). La app la gestiona Jongmin Lee, desarrollador independiente de JML.Studio ("nosotros").
 
@@ -29,7 +29,7 @@ Hablar de un daño que hayas sufrido no es una infracción. Tratamos las cartas 
 - **Sin salas de chat.** Cada carta sobre preocupaciones solo puede recibir una respuesta, y después no hay conversación continuada ni mensajería privada.
 - **Sin identidades.** Las demás personas usuarias nunca ven tu nombre, tu correo ni tu foto de perfil. Solo ven tu carta y el nombre de una región amplia. La app no guarda el nombre ni la foto que envía tu proveedor de inicio de sesión.
 - **Revisión automática antes de la entrega.** Todas las cartas pasan por una revisión automática antes de entregarse. La explotación y las amenazas directas no se entregan, y las cartas que exponen datos de contacto se devuelven para que se corrijan. Tampoco se entregan las cartas de ánimo con contenido sexual, datos de contacto o enlaces. Las cartas difíciles de valorar se retienen y nuestro operador las revisa directamente.
-- **Límites a los anuncios.** No solicitamos anuncios para quienes indican tener 18 años o menos, y todos los anuncios se limitan a la clasificación para todos los públicos (G).
+- A partir de los 14 años, todos intercambian cartas sobre preocupaciones, respuestas y cartas de ánimo en un mismo circuito. Una carta puede venir de una persona adulta o adolescente. Solo solicitamos anuncios no personalizados para todos los públicos (G), después de que elijas ver uno y los controles regionales de privacidad de Google permitan la solicitud. No pedimos permiso para rastrearte entre apps.
 
 ## 4. Cómo denunciar
 

@@ -10,11 +10,13 @@ Você pode excluir sua conta do Mossoming e os dados das suas cartas diretamente
 
 A exclusão acontece na hora, e os rascunhos, o registro de foco, a aparência da sua máquina de escrever (cor, modelo, adesivos e efeitos) e a lista de lembranças no seu celular também são apagados. A coleção de foco guardada com a sua conta no servidor também é excluída. Não dá para desfazer. Se você tem uma assinatura de plano de membro, excluir a conta não a cancela, então cancele primeiro na App Store ou no Google Play.
 
+Guardamos por 90 dias um hash sem dados da conta para confirmar uma exclusão pelo app caso a resposta se perca.
+
 ## Pedir a exclusão sem o app
 
-- **Pela web.** Digite o endereço de e-mail cadastrado na sua conta na nossa [página de pedido de exclusão de conta](https://moss-clubhouse-api-production.motrix.workers.dev/account-deletion?lang=pt-BR).
+- **Pela web.** Abra nossa [página de pedido de exclusão de conta](https://moss-clubhouse-api-production.motrix.workers.dev/account-deletion?lang=pt-BR) e entre com a conta Apple ou Google que você usou no Moss. Você pode confirmar a exclusão ali ou pedir primeiro um link para o e-mail cadastrado.
 - **Por e-mail.** Envie um e-mail para jmjplearner@gmail.com a partir do endereço cadastrado na sua conta e peça a exclusão.
-- **Verificação.** Enviamos um link de verificação de uso único para o e-mail cadastrado na sua conta. Se você usa um endereço de retransmissão privado da Apple, enviamos para ele. O link expira em 24 horas, e abri-lo não exclui nada: você confirma a exclusão mais uma vez na página do link. Quando disponível, você também pode fazer a verificação entrando de novo com o mesmo provedor (Apple ou Google).
+- **Verificação.** Se você pedir um link por e-mail, enviamos para o endereço cadastrado, inclusive se for um endereço de retransmissão privado da Apple. O link expira em 24 horas. Para confirmar a exclusão, entre com a conta Apple ou Google que você usou no Moss.
 - Nunca pedimos documento de identidade, senha nem o conteúdo das cartas.
 - Você pode cancelar o pedido antes de confirmá-lo.
 
@@ -33,7 +35,7 @@ A exclusão acontece na hora, e os rascunhos, o registro de foco, a aparência d
 - As cartas de ânimo que você escreveu ou recebeu, as traduções e os registros de leitura e curtidas
 - As cartas para o seu eu do futuro e as perguntas do papel delas, os cartões-resumo, as retrospectivas e as contagens dos seus pedidos de perguntas, cartões-resumo e retrospectivas
 - Sua lista de bloqueios e os tokens push das notificações
-- Faíscas, itens, visuais, registros de caixas, a faixa etária que você escolheu e os registros de recompensas de anúncios
+- Faíscas, itens, roupas, caixas e registros de recompensas, e a confirmação de ter pelo menos 14 anos
 - Coleção de foco (itens juntados e quando, tempo total por lugar e dias seguidos)
 - Os dados do plano de membro (produto, identificador de transação ou token de compra, expiração). Excluir a sua conta não cancela uma assinatura na loja.
 - As mensagens que você enviou pelo app e as cópias privadas delas
@@ -43,9 +45,10 @@ A exclusão acontece na hora, e os rascunhos, o registro de foco, a aparência d
 Guardamos alguns registros por um período definido, por motivos de segurança e de cumprimento da lei, e depois os excluímos. Veja a seção de retenção da nossa [Política de Privacidade](/moss/pt-br/privacy/) para mais detalhes.
 
 - **Denúncias.** As denúncias que você fez e as denúncias sobre o seu conteúdo são guardadas sem identificadores de usuário por até 90 dias. O motivo e a cópia do conteúdo naquele momento ainda podem identificar alguém.
+- **Restrições e bloqueios.** Se um operador restringiu sua conta ou outras pessoas a bloquearam, guardamos um hash com chave do seu identificador de login da Apple ou do Google, com essa restrição e as contas que bloquearam você, por 1 ano após a exclusão, para que voltem a valer se o mesmo login criar uma conta nova. Não contém o seu ID de conta, o seu e-mail nem as suas cartas. As contas que bloquearam você ficam guardadas pelos IDs de conta delas, e cada bloqueio é removido quando a pessoa que o fez exclui a conta dela.
 - **Registros de pedidos de exclusão feitos fora do app.** Guardados por 90 dias após o encerramento do pedido, e nunca por mais de 180 dias após o recebimento. Não guardamos o endereço de e-mail, apenas um hash.
 - **Faíscas já dadas.** As faíscas que outras pessoas ganharam por responder às suas cartas, ou porque você agradeceu ou curtiu, continuam com elas.
-- **Registros de compras reembolsadas.** O identificador de transação e o horário de uma compra da App Store reembolsada ou revogada são guardados por 3 anos, sem dados da conta.
+- **Registros de compras reembolsadas.** O identificador de transação e o horário de uma compra da App Store reembolsada ou revogada são guardados por 3 anos, sem dados da conta. Depois de 3 anos, excluímos os identificadores originais de transação do registro de reembolso. Para compras vitalícias, inclusive compras antigas de tipo desconhecido, guardamos apenas uma impressão digital sem vínculo com a conta e as datas de reembolso, aviso e eventual reversão enquanto os comprovantes antigos puderem ser verificados.
 - **E-mail.** O que trocamos por e-mail é guardado por 90 dias após o encerramento do pedido e nunca mais de 180 dias após o recebimento.
 - **Histórico de recuperação do banco de dados.** Dependendo do nosso plano de servidor, dados excluídos permanecem no histórico de recuperação do banco de dados por até 30 dias e depois desaparecem automaticamente.
 - As informações que a lei exige que guardemos são guardadas por esse período.

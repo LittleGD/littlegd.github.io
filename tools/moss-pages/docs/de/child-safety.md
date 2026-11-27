@@ -1,6 +1,6 @@
 # Standards zur Kindersicherheit von Mossoming
 
-Gültig ab: 9. November 2026
+Gültig ab: 27. November 2026
 
 Dies sind die Standards, die Mossoming: Moss’ Clubhaus (die „App“) einhält, um sexuellen Missbrauch und sexuelle Ausbeutung von Kindern (CSAE) zu verhindern. Die App wird von Jongmin Lee, einem unabhängigen Entwickler bei JML.Studio („wir“), betrieben.
 
@@ -29,7 +29,7 @@ Folgendes ist verboten. Wenn wir es feststellen, entfernen wir den Inhalt und sc
 - **Keine Chatrooms.** Jeder Sorgenbrief kann nur eine Antwort erhalten, und danach gibt es weder ein fortlaufendes Gespräch noch private Nachrichten.
 - **Keine Identitäten.** Andere Nutzerinnen und Nutzer sehen nie deinen Namen, deine E-Mail-Adresse oder dein Profilfoto. Sie sehen nur deinen Brief und den Namen einer größeren Region. Die App speichert den Namen und das Foto, die dein Anmeldeanbieter sendet, nicht.
 - **Automatische Prüfung vor der Zustellung.** Jeder Brief durchläuft vor der Zustellung eine automatische Prüfung. Ausbeutung und direkte Drohungen werden nicht zugestellt, und Briefe mit offengelegten Kontaktdaten werden zur Überarbeitung zurückgeschickt. Auch Mutmach-Briefe mit sexuellen Inhalten, Kontaktdaten oder Links werden nicht zugestellt. Schwer zu beurteilende Briefe werden zurückgehalten und vom Betreiber direkt geprüft.
-- **Werbebeschränkungen.** Für Nutzerinnen und Nutzer, die angeben, 18 Jahre oder jünger zu sein, fordern wir keine Werbung an, und alle Anzeigen sind auf die Einstufung für alle Altersgruppen (G) beschränkt.
+- Alle ab 14 Jahren tauschen Sorgenbriefe, Antworten und Mutmach-Briefe im selben Zustellkreis aus. Ein Brief kann von Erwachsenen oder Jugendlichen kommen. Wir fordern nur nicht personalisierte Werbung für die Allgemeinheit (G) an, wenn du eine Anzeige ansehen möchtest und Googles regionale Datenschutzprüfung die Anfrage erlaubt. Wir bitten nicht um die Erlaubnis, deine Aktivitäten über Apps hinweg zu verfolgen.
 
 ## 4. So meldest du etwas
 

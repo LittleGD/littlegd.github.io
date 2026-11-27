@@ -3,6 +3,7 @@
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,7 +17,7 @@ STALE = re.compile(
     re.IGNORECASE,
 )
 # Each of these means a global ad-free claim only in the landing text.
-# Youth's explicitly ad-free option is correct and excluded here.
+# Letter features stay usable with rewarded ads off; that is not a global ad-free claim.
 STALE_GLOBAL = re.compile(
     r'\bwith no ads\b|no third-party ads|no (?:analytics or )?advertising SDKs|'
     r'gratis,? (?:y )?sin anuncios|grátis,? (?:e )?sem anúncios|gratuit,? sans publicité|'
@@ -27,28 +28,27 @@ STALE_GLOBAL = re.compile(
 )
 
 
-STALE_AD_PERSONALIZATION = re.compile(
-    r'only non-personalized ads|do not request tracking permission|or target ads to you|'
-    r'solo solicitamos anuncios no personalizados|ni usamos IDFA|'
-    r'apenas anúncios não personalizados|não usamos IDFA|'
-    r'que des annonces non personnalisées|n’utilisons ni l’IDFA|'
-    r'nur nicht personalisierte Anzeigen|weder IDFA|'
-    r'비개인화 광고만|IDFA 또는 Android 광고 ID를 사용하지|'
-    r'非パーソナライズ広告のみ|IDFAやAndroid広告IDを使用しません|'
-    r'只请求非个性化广告|只要求非個人化廣告|不使用 IDFA',
+# The rewarded-ad model the 2026-11-27 edition replaced: an 18-or-younger / 19-or-older
+# age group, personalized ads and an ATT prompt. Ads are now optional, non-personalized
+# and general-audience (G) for everyone aged 14 and over.
+STALE_AD_MODEL = re.compile(
+    r'age group|personalized ads switch|personalized ads are off by default|tracking permission and regional consent|'
+    r'연령대|맞춤 광고 스위치|맞춤 광고가 기본적으로 꺼져|추적 권한과 지역별 동의',
     re.IGNORECASE,
 )
-# Localized stems are sufficient for grammatical inflections in legal copy.
-AD_CHOICES = {
-    'en': ('personalized', 'general', 'do not request ads', 'withdraw', 'this device'),
-    'es': ('personalizados', 'generales', 'no solicitamos anuncios', 'retirar', 'este dispositivo'),
-    'pt-BR': ('personalizados', 'gerais', 'não solicitamos anúncios', 'retirar', 'neste dispositivo'),
-    'fr': ('personnalisées', 'générales', 'ne demandons aucune publicité', 'retirer', 'cet appareil'),
-    'de': ('personalisiert', 'allgemein', 'fordern wir keine Anzeigen an', 'widerrufen', 'diesem Gerät'),
-    'ko': ('맞춤 광고', '일반 광고', '광고를 요청하지 않습니다', '철회', '이 기기'),
-    'ja': ('パーソナライズ広告', '一般広告', '広告をリクエストしません', '取り消', 'この端末'),
-    'zh-Hans': ('个性化', '普通', '不会请求广告', '撤回', '这台设备'),
-    'zh-Hant': ('個人化', '一般', '不會要求廣告', '撤回', '這部裝置'),
+AGE_GROUP = re.compile(r'(?<!\d)1[89](?!\d)')
+G_RATING = re.compile(r'[(（]G[)）]')
+# Localized "we do not request ads" for when Google's consent tool does not permit requests.
+NO_ADS = {
+    'en': 'do not request ads',
+    'es': 'no solicitamos anuncios',
+    'pt-BR': 'não solicitamos anúncios',
+    'fr': 'ne demandons aucune publicité',
+    'de': 'fordern wir keine Anzeigen an',
+    'ko': '광고를 요청하지 않습니다',
+    'ja': '広告をリクエストしません',
+    'zh-Hans': '不会请求广告',
+    'zh-Hant': '不會要求廣告',
 }
 
 
@@ -60,14 +60,15 @@ def shape(value):
     return type(value).__name__
 
 
-def check():
-    expected_shape = None
-    for locale in LOCALES:
-        doc = json.loads((Path(__file__).parent / 'i18n' / f'{locale}.json').read_text())
-        current = shape(doc)
-        if expected_shape is None:
-            expected_shape = current
-        assert current == expected_shape, (locale, 'localized structure')
+def load(locale):
+    return json.loads((Path(__file__).parent / 'i18n' / f'{locale}.json').read_text())
+
+
+def check(locales=LOCALES):
+    expected_shape = shape(load('en'))
+    for locale in locales:
+        doc = load(locale)
+        assert shape(doc) == expected_shape, (locale, 'localized structure differs from en.json')
         landing = doc['landing']
         for text in (landing['description'], *landing['facts']):
             assert not STALE.search(text), (locale, text)
@@ -76,24 +77,21 @@ def check():
         reward = terms['sections'][6]['p'][0]
         assert re.findall(r'(\d+)\s*%', reward) == ['2', '20', '50', '20', '8'], locale
         for text in (reward, privacy['summary'][3], support['faq'][-1]['a'], sections[0]['p'][-2]):
-            assert all(re.search(rf'(?<!\d){age}(?!\d)', text) for age in [18, 19]), (locale, text)
+            assert not AGE_GROUP.search(text), (locale, 'age group', text)
             assert not STALE_GLOBAL.search(text), (locale, text)
-        assert re.search(r'(?<!\d)18(?!\d)', sections[7]['p'][-1]), locale
-        assert terms['date'] == privacy['date'] and re.search(r'(?<!\d)16(?!\d)', terms['date']), locale
+        assert re.search(r'(?<!\d)14(?!\d)', sections[7]['p'][-1]), locale
+        assert terms['date'] == privacy['date'] and re.search(r'(?<!\d)27(?!\d)', terms['date']), locale
         assert 'OpenAI' in sections[3]['p'][0], locale
         providers = sections[4]['list']
         assert all(marker in providers[2] for marker in ('APNs', 'FCM')), locale
         assert all(marker in providers[3] for marker in ('Google AdMob', 'UMP', 'https://policies.google.com/privacy', 'IP', 'SDK')), locale
         platform = sections[4]['after'][0]
-        assert all(marker in platform for marker in ('iOS', 'ATT', 'IDFA', 'Android', 'AdServices')), locale
+        assert all(marker in platform for marker in ('iOS', 'ATT', 'Android', 'AdServices')), locale
         assert len(sections[4]['after']) == 2, locale
         assert len(sections[2]['p']) == 2 and len(sections[5]['p']) == 6 and len(sections[6]['p']) == 3, locale
-        personalized, general, no_ads, withdraw, device = AD_CHOICES[locale]
-        for text in (reward, support['faq'][-1]['a'], privacy['summary'][3], platform, sections[6]['p'][1]):
-            assert all(marker in text.casefold() for marker in (personalized, general)), (locale, text)
-        assert no_ads in platform, locale
-        assert 'ATT' in sections[6]['p'][1] and 'Android' in sections[6]['p'][1], locale
-        assert device in sections[5]['p'][-1], locale
+        for text in (reward, support['faq'][-1]['a'], privacy['summary'][3], platform):
+            assert G_RATING.search(text), (locale, 'general-audience (G) ads', text)
+        assert NO_ADS[locale] in platform, locale
         base = ROOT / 'moss' / ('' if locale == 'en' else locale.lower())
         evidence = {
             'landing': [landing['description'], landing['facts'][2]],
@@ -107,12 +105,16 @@ def check():
             output = (base / PAGES[page] / 'index.html').read_text()
             assert f'<html lang="{locale}">' in output, (locale, page)
             assert not STALE_GLOBAL.search(output), (locale, page, 'stale ad-free claim')
-            assert not STALE_AD_PERSONALIZATION.search(output), (locale, page, 'stale personalization claim')
+            assert not STALE_AD_MODEL.search(output), (locale, page, 'stale age-group or personalized-ad claim')
+            assert not AGE_GROUP.search(re.sub(r'<[^>]+>', ' ', output)), (locale, page, 'stale 18/19 age group')
             for fragment in fragments:
                 assert fragment in output or html.escape(fragment, quote=True) in output, (locale, page, fragment)
     assert len(list((ROOT / 'moss').glob('**/index.html'))) == 54
-    print('PASS: 9 locale structures, 36 generated pages, rewards 2/20/50/20/8%, age/AdMob, ad choices and fallbacks, APNs/FCM coverage, no stale ad claims.')
+    print(f'PASS ({", ".join(locales)}): locale structure, effective date, rewards 2/20/50/20/8%, '
+          'no age group, optional non-personalized (G) ads, AdMob and APNs/FCM coverage, no stale ad claims.')
 
 
 if __name__ == '__main__':
-    check()
+    wanted = tuple(sys.argv[1:]) or LOCALES
+    assert set(wanted) <= set(LOCALES), f'unknown locale; choose from {LOCALES}'
+    check(wanted)
