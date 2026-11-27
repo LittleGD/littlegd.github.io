@@ -29,7 +29,7 @@ Falar sobre um mal que você sofreu não é uma violação. Tratamos as cartas q
 - **Sem salas de conversa.** Cada carta sobre preocupações pode receber apenas uma resposta, e depois disso não há conversa contínua nem mensagens privadas.
 - **Sem identidades.** Outros usuários nunca veem seu nome, seu e-mail ou sua foto de perfil. Eles veem apenas sua carta e o nome de uma região ampla. O app não guarda o nome nem a foto enviados pelo seu provedor de login.
 - **Análise automática antes da entrega.** Todas as cartas passam por uma análise automática antes da entrega. Exploração e ameaças diretas não são entregues, e cartas com contatos expostos são devolvidas para ajustes. Cartas de ânimo com conteúdo sexual, contatos ou links também não são entregues. Cartas difíceis de avaliar ficam retidas, e nosso administrador as verifica diretamente.
-- A partir dos 14 anos, todos trocam cartas sobre preocupações, respostas e cartas de ânimo na mesma rede. Uma carta pode vir de uma pessoa adulta ou adolescente. Só solicitamos anúncios não personalizados para o público geral (G) quando você escolhe assistir a um e os controles regionais de privacidade do Google permitem o pedido. Não pedimos permissão para rastrear você entre apps.
+- A partir dos 14 anos, todos trocam cartas sobre preocupações, respostas e cartas de ânimo na mesma rede. Uma carta pode vir de uma pessoa adulta ou adolescente. Só solicitamos anúncios quando você escolhe assistir a um e os controles regionais de privacidade do Google permitem o pedido. No iOS com o rastreamento permitido, solicitamos anúncios personalizados para o público geral (G); caso contrário, e no Android, anúncios não personalizados classificados até adolescentes (T).
 
 ## 4. Como denunciar
 

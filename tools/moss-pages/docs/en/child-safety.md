@@ -29,7 +29,7 @@ Talking about harm you have experienced is not a violation. We treat letters tha
 - **No chat rooms.** Each worry letter can receive only one reply, and there is no ongoing conversation or private messaging after that.
 - **No identities.** Other users never see your name, email or profile photo. They see only your letter and a wide region name. The app does not store the name or photo your sign-in provider sends.
 - **Automated review before delivery.** Every letter goes through an automated review before delivery. Exploitation and direct threats are not delivered, and exposed contact details are sent back for changes. Encouragement letters with sexual content, contact details or links are not delivered either. Letters that are hard to judge are held, and our operator checks them directly.
-- People aged 14 and over exchange worry letters, replies and encouragement letters in one pool. A letter may come from an adult or a teenager. We request only non-personalized, general-audience (G) ads, after you choose to watch one and Google's regional privacy checks allow the request. We do not request permission to track you across apps.
+- People aged 14 and over exchange worry letters, replies and encouragement letters in one pool. A letter may come from an adult or a teenager. We request ads only after you choose to watch one and Google's regional privacy checks allow the request. On iOS with tracking allowed, we request personalized general-audience (G) ads; otherwise, and on Android, non-personalized ads rated up to teen (T).
 
 ## 4. How to report
 

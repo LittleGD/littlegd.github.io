@@ -28,9 +28,11 @@ STALE_GLOBAL = re.compile(
 )
 
 
-# The rewarded-ad model the 2026-11-27 edition replaced: an 18-or-younger / 19-or-older
-# age group, personalized ads and an ATT prompt. Ads are now optional, non-personalized
-# and general-audience (G) for everyone aged 14 and over.
+# The rewarded-ad models earlier editions replaced: an 18-or-younger / 19-or-older age
+# group with a personalized-ads switch, and later "no ATT prompt, non-personalized (G) for
+# everyone". Ads are now optional for everyone aged 14 and over: iOS asks for ATT once after
+# onboarding (allowed: personalized, rated up to G); denied or undetermined, and always on
+# Android: non-personalized, rated up to teen (T).
 STALE_AD_MODEL = re.compile(
     r'age group|personalized ads switch|personalized ads are off by default|tracking permission and regional consent|'
     r'연령대|맞춤 광고 스위치|맞춤 광고가 기본적으로 꺼져|추적 권한과 지역별 동의',
@@ -38,6 +40,20 @@ STALE_AD_MODEL = re.compile(
 )
 AGE_GROUP = re.compile(r'(?<!\d)1[89](?!\d)')
 G_RATING = re.compile(r'[(（]G[)）]')
+T_RATING = re.compile(r'[(（]T[)）]')
+# The "we never ask for ATT / permission to track" claims, now false: iOS asks once after onboarding.
+STALE_NO_ATT = re.compile(
+    r'we do not ask for App Tracking Transparency|we do not request permission to track|'
+    r'ATT\) 권한을 요청하지 않습니다|추적할 권한은 요청하지 않습니다|'
+    r'no pedimos el permiso de transparencia|no pedimos permiso para rastrearte|'
+    r'não pedimos a permissão da Transparência|não pedimos permissão para rastrear|'
+    r'ne demandons pas l’autorisation de transparence|ne demandons pas l’autorisation de vous suivre|'
+    r'bitten wir nicht über App-Tracking-Transparenz|wir bitten nicht um die Erlaubnis|'
+    r'ATT）の許可を求めません|追跡の許可は求めません|'
+    r'不会通过 App 跟踪透明度|我们不会请求跨应用跟踪权限|'
+    r'不會透過 App 追蹤透明度|我們不會要求跨 App 追蹤權限',
+    re.IGNORECASE,
+)
 # Localized "we do not request ads" for when Google's consent tool does not permit requests.
 NO_ADS = {
     'en': 'do not request ads',
@@ -68,6 +84,7 @@ def check(locales=LOCALES):
     expected_shape = shape(load('en'))
     for locale in locales:
         doc = load(locale)
+        assert not STALE_NO_ATT.search(json.dumps(doc, ensure_ascii=False)), (locale, 'stale "we do not ask for ATT" claim')
         assert shape(doc) == expected_shape, (locale, 'localized structure differs from en.json')
         landing = doc['landing']
         for text in (landing['description'], *landing['facts']):
@@ -91,7 +108,10 @@ def check(locales=LOCALES):
         assert len(sections[2]['p']) == 2 and len(sections[5]['p']) == 6 and len(sections[6]['p']) == 3, locale
         for text in (reward, support['faq'][-1]['a'], privacy['summary'][3], platform):
             assert G_RATING.search(text), (locale, 'general-audience (G) ads', text)
+            assert T_RATING.search(text), (locale, 'teen (T) ads', text)
         assert NO_ADS[locale] in platform, locale
+        child_safety = (Path(__file__).parent / 'docs' / locale / 'child-safety.md').read_text()
+        assert not STALE_NO_ATT.search(child_safety) and G_RATING.search(child_safety) and T_RATING.search(child_safety), (locale, 'child-safety ad claim')
         base = ROOT / 'moss' / ('' if locale == 'en' else locale.lower())
         evidence = {
             'landing': [landing['description'], landing['facts'][2]],
@@ -106,12 +126,14 @@ def check(locales=LOCALES):
             assert f'<html lang="{locale}">' in output, (locale, page)
             assert not STALE_GLOBAL.search(output), (locale, page, 'stale ad-free claim')
             assert not STALE_AD_MODEL.search(output), (locale, page, 'stale age-group or personalized-ad claim')
+            assert not STALE_NO_ATT.search(output), (locale, page, 'stale "we do not ask for ATT" claim')
             assert not AGE_GROUP.search(re.sub(r'<[^>]+>', ' ', output)), (locale, page, 'stale 18/19 age group')
             for fragment in fragments:
                 assert fragment in output or html.escape(fragment, quote=True) in output, (locale, page, fragment)
     assert len(list((ROOT / 'moss').glob('**/index.html'))) == 54
     print(f'PASS ({", ".join(locales)}): locale structure, effective date, rewards 2/20/50/20/8%, '
-          'no age group, optional non-personalized (G) ads, AdMob and APNs/FCM coverage, no stale ad claims.')
+          'no age group, optional ads (iOS ATT allowed: personalized (G); otherwise and Android: non-personalized up to (T)), '
+          'no stale no-ATT claims, AdMob and APNs/FCM coverage, no stale ad claims.')
 
 
 if __name__ == '__main__':
