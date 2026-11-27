@@ -1,6 +1,6 @@
-# Eliminación de la cuenta de Moss’s Club house
+# Eliminación de la cuenta de Mossoming
 
-Puedes eliminar tu cuenta de Moss’s Club house y los datos de tus cartas directamente en la app, o pedir la eliminación en la web o por correo sin la app. No necesitas volver a instalar la app.
+Puedes eliminar tu cuenta de Mossoming y los datos de tus cartas directamente en la app, o pedir la eliminación en la web o por correo sin la app. No necesitas volver a instalar la app.
 
 ## Eliminar desde la app
 

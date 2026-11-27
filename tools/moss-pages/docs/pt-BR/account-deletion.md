@@ -1,6 +1,6 @@
-# Exclusão de conta do Moss’s Club house
+# Exclusão de conta do Mossoming
 
-Você pode excluir sua conta do Moss’s Club house e os dados das suas cartas diretamente no app, ou pedir a exclusão pela web ou por e-mail sem o app. Não é preciso reinstalar o app.
+Você pode excluir sua conta do Mossoming e os dados das suas cartas diretamente no app, ou pedir a exclusão pela web ou por e-mail sem o app. Não é preciso reinstalar o app.
 
 ## Excluir no app
 

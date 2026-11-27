@@ -1,6 +1,6 @@
-# Kontolöschung bei Moss’s Club house
+# Kontolöschung bei Mossoming
 
-Du kannst dein Moss’s Club house-Konto und deine Briefdaten direkt in der App löschen oder die Löschung ohne die App im Web oder per E-Mail beantragen. Du musst die App dafür nicht erneut installieren.
+Du kannst dein Mossoming-Konto und deine Briefdaten direkt in der App löschen oder die Löschung ohne die App im Web oder per E-Mail beantragen. Du musst die App dafür nicht erneut installieren.
 
 ## In der App löschen
 

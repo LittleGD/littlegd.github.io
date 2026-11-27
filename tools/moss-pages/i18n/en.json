@@ -7,15 +7,16 @@
     "terms": "Terms of Use",
     "privacy": "Privacy Policy",
     "childSafety": "Child Safety",
-    "home": "Moss’s Club house",
+    "home": "Mossoming",
     "studio": "JML.Studio",
     "soon": "Coming soon to iPhone and Android",
     "effective": "Effective date: {date}",
-    "date": "November 1, 2026"
+    "date": "November 1, 2026",
+    "appName": "Mossoming: Moss's clubhouse"
   },
   "landing": {
-    "title": "Moss’s Club house · Anonymous letters carried by Moss",
-    "description": "Write a worry on a typewriter. Moss carries it to another city, and a stranger writes back. Every letter is written by a person. Free on iPhone and Android.",
+    "title": "Mossoming: Moss's clubhouse · Anonymous letters carried by Moss",
+    "description": "Every day, blooming with Moss. Write a worry on a typewriter. Moss carries it to another city, and a stranger writes back. Every letter is written by a person. Free on iPhone and Android.",
     "h1": "Write a worry.<br> Moss delivers it.",
     "lede": "Someone in another city reads it and writes back.",
     "artAlt": "Moss, a garden gnome with a red pointed hat and a white beard",
@@ -43,17 +44,17 @@
     "safety": "Report or block a letter right from the letter. If you might be in danger, don’t wait for a reply. Contact local emergency services now."
   },
   "support": {
-    "title": "Support · Moss’s Club house",
-    "description": "Help with Moss’s Club house: contact, letters and replies, reporting and blocking, and deleting your account.",
-    "h1": "Moss’s Club house Support",
+    "title": "Support · Mossoming",
+    "description": "Help with Mossoming: contact, letters and replies, reporting and blocking, and deleting your account.",
+    "h1": "Mossoming Support",
     "lede": "Questions, or something not working? Write to us.",
     "contactTitle": "Contact",
     "contactBody": "We review and handle in-app feedback once a week. Tell us your phone model, its OS version and what happened on which screen, and we can help faster. You can write in any language. Please don’t include the text of anyone else’s letter. Safety reports are handled separately.",
-    "subject": "Moss’s Club house",
+    "subject": "Mossoming",
     "reportTitle": "Reporting a letter",
     "reportBody": "To report a letter or reply, open it in the app and tap Report letter. Your reason and the content as you saw it reach our operators privately, so you don’t need to copy anything. You can also tap Block this sender so you won’t exchange letters with that person again.",
     "dangerTitle": "If you are in danger",
-    "dangerBody": "Moss’s Club house can’t respond to emergencies. If you or someone else might be in immediate danger, contact local emergency services or someone nearby now. Don’t wait for a letter reply.",
+    "dangerBody": "Mossoming can’t respond to emergencies. If you or someone else might be in immediate danger, contact local emergency services or someone nearby now. Don’t wait for a letter reply.",
     "faq": [
       {
         "q": "Do I need an account?",
@@ -101,10 +102,10 @@
     ]
   },
   "terms": {
-    "title": "Terms of Use · Moss’s Club house",
-    "description": "The rules for using Moss’s Club house: who can use it, what letters may contain, reporting, AI review and your account.",
-    "h1": "Moss’s Club house Terms of Use",
-    "intro": "Moss’s Club house (the “app”) is made by Jongmin Lee, an independent developer at JML.Studio (“we”). By creating an account or using the app, you agree to these terms. If you don’t agree, please don’t use the app.",
+    "title": "Terms of Use · Mossoming",
+    "description": "The rules for using Mossoming: who can use it, what letters may contain, reporting, AI review and your account.",
+    "h1": "Mossoming Terms of Use",
+    "intro": "Mossoming: Moss's clubhouse (the “app”) is made by Jongmin Lee, an independent developer at JML.Studio (“we”). By creating an account or using the app, you agree to these terms. If you don’t agree, please don’t use the app.",
     "sections": [
       {
         "h": "1. What the app is",
@@ -128,7 +129,7 @@
       {
         "h": "4. Letter rules",
         "p": [
-          "Moss’s Club house works because people are kind to strangers. When you write a letter or a reply, you agree not to:"
+          "Mossoming works because people are kind to strangers. When you write a letter or a reply, you agree not to:"
         ],
         "list": [
           "harass, threaten, insult or shame anyone, or encourage anyone to hurt themselves or others;",
@@ -213,10 +214,10 @@
     "date": "November 16, 2026"
   },
   "privacy": {
-    "title": "Privacy Policy · Moss’s Club house",
-    "description": "How Moss’s Club house handles your data: your account, letters and replies, approximate location, AI review and translation, notifications, and your choices.",
-    "h1": "Moss’s Club house Privacy Policy",
-    "intro": "Moss’s Club house (the “app”) is made by Jongmin Lee, an independent developer at JML.Studio (“we”). This policy explains what information the app uses, why, who helps us process it and how long we keep it.",
+    "title": "Privacy Policy · Mossoming",
+    "description": "How Mossoming handles your data: your account, letters and replies, approximate location, AI review and translation, notifications, and your choices.",
+    "h1": "Mossoming Privacy Policy",
+    "intro": "Mossoming: Moss's clubhouse (the “app”) is made by Jongmin Lee, an independent developer at JML.Studio (“we”). This policy explains what information the app uses, why, who helps us process it and how long we keep it.",
     "summaryTitle": "Summary",
     "summary": [
       "Other users never see your name or email. They see your letter and an approximate region.",

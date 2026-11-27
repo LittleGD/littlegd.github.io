@@ -1,6 +1,6 @@
-# Suppression du compte Moss’s Club house
+# Suppression du compte Mossoming
 
-Vous pouvez supprimer votre compte Moss’s Club house et les données de vos lettres directement dans l’application, ou demander la suppression sur le web ou par e-mail sans l’application. Vous n’avez pas besoin de réinstaller l’application.
+Vous pouvez supprimer votre compte Mossoming et les données de vos lettres directement dans l’application, ou demander la suppression sur le web ou par e-mail sans l’application. Vous n’avez pas besoin de réinstaller l’application.
 
 ## Supprimer dans l’application
 

@@ -1,8 +1,8 @@
-# Standards zur Kindersicherheit von Moss’s Club house
+# Standards zur Kindersicherheit von Mossoming
 
 Gültig ab: 9. November 2026
 
-Dies sind die Standards, die Moss’s Club house (die „App“) einhält, um sexuellen Missbrauch und sexuelle Ausbeutung von Kindern (CSAE) zu verhindern. Die App wird von Jongmin Lee, einem unabhängigen Entwickler bei JML.Studio („wir“), betrieben.
+Dies sind die Standards, die Mossoming: Moss’ Clubhaus (die „App“) einhält, um sexuellen Missbrauch und sexuelle Ausbeutung von Kindern (CSAE) zu verhindern. Die App wird von Jongmin Lee, einem unabhängigen Entwickler bei JML.Studio („wir“), betrieben.
 
 ## 1. Unsere Grundsätze
 

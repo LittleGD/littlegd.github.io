@@ -1,8 +1,8 @@
-# Normas de seguridad infantil de Moss’s Club house
+# Normas de seguridad infantil de Mossoming
 
 Fecha de entrada en vigor: 9 de noviembre de 2026
 
-Estas son las normas que sigue Moss’s Club house (la "app") para prevenir el abuso y la explotación sexual infantil (CSAE). La app la gestiona Jongmin Lee, desarrollador independiente de JML.Studio ("nosotros").
+Estas son las normas que sigue Mossoming: el club de Moss (la "app") para prevenir el abuso y la explotación sexual infantil (CSAE). La app la gestiona Jongmin Lee, desarrollador independiente de JML.Studio ("nosotros").
 
 ## 1. Nuestros principios
 

@@ -7,15 +7,16 @@
     "terms": "Termos de Uso",
     "privacy": "Política de Privacidade",
     "childSafety": "Segurança infantil",
-    "home": "Moss’s Club house",
+    "home": "Mossoming",
     "studio": "JML.Studio",
     "soon": "Em breve para iPhone e Android",
     "effective": "Data de vigência: {date}",
-    "date": "1 de novembro de 2026"
+    "date": "1 de novembro de 2026",
+    "appName": "Mossoming: o clube do Moss"
   },
   "landing": {
-    "title": "Moss’s Club house · Cartas anônimas levadas pelo Moss",
-    "description": "Escreva uma preocupação numa máquina de escrever. O Moss leva a carta para outra cidade e um desconhecido responde. Cada carta é escrita por uma pessoa. Grátis no iPhone e no Android.",
+    "title": "Mossoming: o clube do Moss · Cartas anônimas levadas pelo Moss",
+    "description": "Todo dia, florescendo com Moss. Escreva uma preocupação numa máquina de escrever. O Moss leva a carta para outra cidade e um desconhecido responde. Cada carta é escrita por uma pessoa. Grátis no iPhone e no Android.",
     "h1": "Escreva uma preocupação.<br> O Moss entrega.",
     "lede": "Alguém em outra cidade lê e responde.",
     "artAlt": "Moss, um gnomo de jardim com chapéu vermelho pontudo e barba branca",
@@ -43,17 +44,17 @@
     "safety": "Você pode denunciar ou bloquear uma carta direto nela. Se estiver em perigo, não espere uma resposta. Ligue agora para os serviços de emergência da sua região."
   },
   "support": {
-    "title": "Suporte · Moss’s Club house",
-    "description": "Ajuda com o Moss’s Club house: contato, cartas e respostas, denúncias e bloqueios, e como excluir sua conta.",
-    "h1": "Suporte do Moss’s Club house",
+    "title": "Suporte · Mossoming",
+    "description": "Ajuda com o Mossoming: contato, cartas e respostas, denúncias e bloqueios, e como excluir sua conta.",
+    "h1": "Suporte do Mossoming",
     "lede": "Tem alguma dúvida ou algo não está funcionando? Escreva para nós.",
     "contactTitle": "Contato",
     "contactBody": "Analisamos e tratamos as mensagens enviadas pelo app uma vez por semana. Conte o modelo do seu celular, a versão do sistema e o que aconteceu em qual tela, e poderemos ajudar mais rápido. Você pode escrever em qualquer idioma. Por favor, não inclua o texto da carta de outra pessoa. Denúncias de segurança são tratadas separadamente.",
-    "subject": "Moss’s Club house",
+    "subject": "Mossoming",
     "reportTitle": "Denunciar uma carta",
     "reportBody": "Para denunciar uma carta ou uma resposta, abra-a no app e toque em Denunciar carta. O motivo e o conteúdo como você o viu chegam de forma privada à equipe responsável, então você não precisa copiar nada. Você também pode tocar em Bloquear quem enviou para não trocar mais cartas com essa pessoa.",
     "dangerTitle": "Se você está em perigo",
-    "dangerBody": "O Moss’s Club house não consegue atender emergências. Se você ou outra pessoa pode estar em perigo imediato, entre em contato agora com os serviços de emergência locais ou com alguém por perto. Não espere pela resposta de uma carta.",
+    "dangerBody": "O Mossoming não consegue atender emergências. Se você ou outra pessoa pode estar em perigo imediato, entre em contato agora com os serviços de emergência locais ou com alguém por perto. Não espere pela resposta de uma carta.",
     "faq": [
       {
         "q": "Preciso de uma conta?",
@@ -101,10 +102,10 @@
     ]
   },
   "terms": {
-    "title": "Termos de Uso · Moss’s Club house",
-    "description": "As regras para usar o Moss’s Club house: quem pode usar, o que as cartas podem conter, denúncias, análise por IA e sua conta.",
-    "h1": "Termos de Uso do Moss’s Club house",
-    "intro": "O Moss’s Club house (o “app”) é feito por Jongmin Lee, desenvolvedor independente da JML.Studio (“nós”). Ao criar uma conta ou usar o app, você concorda com estes termos. Se não concordar, por favor, não use o app.",
+    "title": "Termos de Uso · Mossoming",
+    "description": "As regras para usar o Mossoming: quem pode usar, o que as cartas podem conter, denúncias, análise por IA e sua conta.",
+    "h1": "Termos de Uso do Mossoming",
+    "intro": "O Mossoming: o clube do Moss (o “app”) é feito por Jongmin Lee, desenvolvedor independente da JML.Studio (“nós”). Ao criar uma conta ou usar o app, você concorda com estes termos. Se não concordar, por favor, não use o app.",
     "sections": [
       {
         "h": "1. O que é o app",
@@ -128,7 +129,7 @@
       {
         "h": "4. Regras das cartas",
         "p": [
-          "O Moss’s Club house funciona porque as pessoas são gentis com desconhecidos. Ao escrever uma carta ou uma resposta, você concorda em não:"
+          "O Mossoming funciona porque as pessoas são gentis com desconhecidos. Ao escrever uma carta ou uma resposta, você concorda em não:"
         ],
         "list": [
           "assediar, ameaçar, insultar ou envergonhar ninguém, nem incentivar alguém a machucar a si mesmo ou a outras pessoas;",
@@ -213,10 +214,10 @@
     "date": "16 de novembro de 2026"
   },
   "privacy": {
-    "title": "Política de Privacidade · Moss’s Club house",
-    "description": "Como o Moss’s Club house trata seus dados: sua conta, cartas e respostas, localização aproximada, análise e tradução por IA, notificações e suas escolhas.",
-    "h1": "Política de Privacidade do Moss’s Club house",
-    "intro": "O Moss’s Club house (o “app”) é feito por Jongmin Lee, desenvolvedor independente da JML.Studio (“nós”). Esta política explica quais informações o app usa, por quê, quem nos ajuda a processá-las e por quanto tempo as guardamos.",
+    "title": "Política de Privacidade · Mossoming",
+    "description": "Como o Mossoming trata seus dados: sua conta, cartas e respostas, localização aproximada, análise e tradução por IA, notificações e suas escolhas.",
+    "h1": "Política de Privacidade do Mossoming",
+    "intro": "O Mossoming: o clube do Moss (o “app”) é feito por Jongmin Lee, desenvolvedor independente da JML.Studio (“nós”). Esta política explica quais informações o app usa, por quê, quem nos ajuda a processá-las e por quanto tempo as guardamos.",
     "summaryTitle": "Resumo",
     "summary": [
       "Outros usuários nunca veem seu nome nem seu e-mail. Eles veem sua carta e uma região aproximada.",

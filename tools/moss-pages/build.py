@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the Moss's Club house pages (landing, support, terms, privacy) for
+"""Builds the Mossoming (Moss's clubhouse) pages (landing, support, terms, privacy) for
 every language from i18n/<lang>.json into <site>/moss/. The child safety and
 account deletion pages come from docs/<lang>/*.md instead. Usage:
     python3 tools/moss-pages/build.py .   (from the repo root)
@@ -76,7 +76,7 @@ def head(t, code, slug, lang, locale, page, title, desc, all_t):
             '@context': 'https://schema.org',
             '@type': 'MobileApplication',
             '@id': BASE + '/moss/#app',
-            'name': 'Moss’s Club house',
+            'name': t['common']['appName'],
             'description': desc,
             'url': url,
             'image': BASE + '/assets/moss-icon-512.png',
@@ -130,7 +130,7 @@ def header(t, code, page, all_t):
     return f'''<body class="page-{page.strip('/') or 'home'}">
 <a class="skip" href="#main">{esc(c['skip'])}</a>
 <header class="top"><div class="top-inner wrap">
- <a class="brand" href="{home}"><img src="/assets/moss-icon-512.png" width="36" height="36" alt=""><span translate="no">Moss’s Club house</span></a>
+ <a class="brand" href="{home}"><img src="/assets/moss-icon-512.png" width="36" height="36" alt=""><span translate="no">{esc(c['home'])}</span></a>
  <details class="lang"><summary><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.25"/><path d="M1.75 8h12.5M8 1.75c1.7 1.8 2.6 3.9 2.6 6.25S9.7 12.45 8 14.25C6.3 12.45 5.4 10.35 5.4 8S6.3 3.55 8 1.75z"/></svg><span class="sr">{esc(c['language'])}: </span>{esc(t['langName'])}</summary><ul class="lang-menu" role="list">{items}</ul></details>
 </div></header>'''
 
@@ -139,7 +139,7 @@ def footer(t, code):
     c = t['common']
     s = slug_of(code)
     return f'''<footer class="foot"><div class="wrap foot-inner">
- <nav aria-label="Moss’s Club house"><a href="{path(s, '')}" translate="no">Moss’s Club house</a><a href="{path(s, 'support/')}">{esc(c['support'])}</a><a href="{path(s, 'terms/')}">{esc(c['terms'])}</a><a href="{path(s, 'privacy/')}">{esc(c['privacy'])}</a><a href="{path(s, 'child-safety/')}">{esc(c['childSafety'])}</a><a href="/">JML.Studio</a></nav>
+ <nav aria-label="{esc(c['home'])}"><a href="{path(s, '')}" translate="no">{esc(c['home'])}</a><a href="{path(s, 'support/')}">{esc(c['support'])}</a><a href="{path(s, 'terms/')}">{esc(c['terms'])}</a><a href="{path(s, 'privacy/')}">{esc(c['privacy'])}</a><a href="{path(s, 'child-safety/')}">{esc(c['childSafety'])}</a><a href="/">JML.Studio</a></nav>
  <p>&copy; 2026 JML.Studio</p>
 </div></footer>
 </body>
@@ -169,7 +169,7 @@ def landing(t):
     return f'''<main id="main">
  <section class="hero wrap" aria-labelledby="hero-title">
   <div class="hero-copy">
-   <h1 id="hero-title"><span class="sr" translate="no">Moss’s Club house. </span>{L['h1']}</h1>
+   <h1 id="hero-title"><span class="sr" translate="no">{esc(t['common']['appName'])}. </span>{L['h1']}</h1>
    <p class="lede">{esc(L['lede'])}</p>
    {stores(t)}
   </div>

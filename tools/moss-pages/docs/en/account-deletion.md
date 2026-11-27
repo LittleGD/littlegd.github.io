@@ -1,6 +1,6 @@
-# Moss’s Club house Account Deletion
+# Mossoming Account Deletion
 
-You can delete your Moss’s Club house account and letter data right in the app, or ask for deletion on the web or by email without the app. You don't need to reinstall the app.
+You can delete your Mossoming account and letter data right in the app, or ask for deletion on the web or by email without the app. You don't need to reinstall the app.
 
 ## Delete in the app
 

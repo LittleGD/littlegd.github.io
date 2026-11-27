@@ -1,8 +1,8 @@
-# Moss’s Club house 兒童安全標準
+# 默思明兒童安全標準
 
 生效日期：2026年11月9日
 
-本標準是 Moss’s Club house（以下稱「本 App」）為防止兒童性虐待和性剝削（CSAE）而遵守的標準。本 App 由 JML.Studio（以下稱「我們」）的獨立開發者 Jongmin Lee 營運。
+本標準是默思明：Moss的俱樂部（以下稱「本 App」）為防止兒童性虐待和性剝削（CSAE）而遵守的標準。本 App 由 JML.Studio（以下稱「我們」）的獨立開發者 Jongmin Lee 營運。
 
 ## 1. 我們的原則
 

@@ -1,8 +1,8 @@
-# Moss’s Club house Child Safety Standards
+# Mossoming Child Safety Standards
 
 Effective date: November 9, 2026
 
-These are the standards Moss’s Club house (the "app") follows to prevent child sexual abuse and exploitation (CSAE). The app is run by Jongmin Lee, an independent developer at JML.Studio ("we").
+These are the standards Mossoming: Moss's clubhouse (the "app") follows to prevent child sexual abuse and exploitation (CSAE). The app is run by Jongmin Lee, an independent developer at JML.Studio ("we").
 
 ## 1. Our principles
 

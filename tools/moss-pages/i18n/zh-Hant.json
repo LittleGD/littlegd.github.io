@@ -7,15 +7,16 @@
     "terms": "使用條款",
     "privacy": "隱私權政策",
     "childSafety": "兒童安全",
-    "home": "Moss’s Club house",
+    "home": "默思明",
     "studio": "JML.Studio",
     "soon": "即將在 iPhone 和 Android 上架",
     "effective": "生效日期：{date}",
-    "date": "2026年11月1日"
+    "date": "2026年11月1日",
+    "appName": "默思明：Moss的俱樂部"
   },
   "landing": {
-    "title": "Moss’s Club house · 由 Moss 遞送的匿名信",
-    "description": "用打字機寫下一個煩惱，Moss 會把信帶到另一座城市，由陌生人讀完並回信。每封信都出自真人之手。iPhone 和 Android 免費。",
+    "title": "默思明：Moss的俱樂部 · 由 Moss 遞送的匿名信",
+    "description": "與 Moss 一起綻放的每一天。用打字機寫下一個煩惱，Moss 會把信帶到另一座城市，由陌生人讀完並回信。每封信都出自真人之手。iPhone 和 Android 免費。",
     "h1": "寫下煩惱，<br>Moss 幫你送出。",
     "lede": "另一座城市的某個人會讀到，並回信給你。",
     "artAlt": "Moss，一個戴著紅色尖帽、留著白鬍子的園藝小矮人",
@@ -43,17 +44,17 @@
     "safety": "你可以在信件頁面直接檢舉或封鎖。如果你可能有危險，不要等回信，請馬上聯絡當地的緊急服務。"
   },
   "support": {
-    "title": "支援 · Moss’s Club house",
-    "description": "Moss’s Club house 使用說明：聯絡我們、信件與回信、檢舉與封鎖，以及刪除帳戶。",
-    "h1": "Moss’s Club house 支援",
+    "title": "支援 ·默思明",
+    "description": "默思明使用說明：聯絡我們、信件與回信、檢舉與封鎖，以及刪除帳戶。",
+    "h1": "默思明支援",
     "lede": "有疑問，或是哪裡出了問題？寫信告訴我們吧。",
     "contactTitle": "聯絡我們",
     "contactBody": "我們每週查看並處理一次透過 App 提交的問題與回饋。 請告訴我們你的手機型號、系統版本，以及在哪個畫面發生了什麼事，這樣我們能更快幫上忙。用任何語言寫都可以。請不要附上別人寫的信的內容。 安全檢舉會另行處理。",
-    "subject": "Moss’s Club house",
+    "subject": "默思明",
     "reportTitle": "檢舉信件",
     "reportBody": "要檢舉某封信或回信，請在 App 中開啟它，點按「檢舉信件」。檢舉原因和你看到的內容會私下送達營運人員，不需要複製。你也可以點按「封鎖寄件者」，之後就不會再與這個人互寄信件。",
     "dangerTitle": "如果你正身處危險之中",
-    "dangerBody": "Moss’s Club house 無法處理緊急狀況。如果你或他人可能面臨迫切的危險，請立刻聯絡當地的緊急服務，或身邊的人，不要等待信件的回覆。",
+    "dangerBody": "默思明無法處理緊急狀況。如果你或他人可能面臨迫切的危險，請立刻聯絡當地的緊急服務，或身邊的人，不要等待信件的回覆。",
     "faq": [
       {
         "q": "需要帳號嗎？",
@@ -101,10 +102,10 @@
     ]
   },
   "terms": {
-    "title": "使用條款 · Moss’s Club house",
-    "description": "使用 Moss’s Club house 的規則：誰可以使用、信件可以包含什麼、檢舉、AI 審核，以及你的帳戶。",
-    "h1": "Moss’s Club house 使用條款",
-    "intro": "Moss’s Club house（以下簡稱「App」）由獨立開發者 Jongmin Lee 在 JML.Studio（以下簡稱「我們」）製作。建立帳戶或使用 App，即表示你同意本條款。如果你不同意，請不要使用 App。",
+    "title": "使用條款 ·默思明",
+    "description": "使用默思明的規則：誰可以使用、信件可以包含什麼、檢舉、AI 審核，以及你的帳戶。",
+    "h1": "默思明使用條款",
+    "intro": "默思明：Moss的俱樂部（以下簡稱「App」）由獨立開發者 Jongmin Lee 在 JML.Studio（以下簡稱「我們」）製作。建立帳戶或使用 App，即表示你同意本條款。如果你不同意，請不要使用 App。",
     "sections": [
       {
         "h": "1. App 是什麼",
@@ -128,7 +129,7 @@
       {
         "h": "4. 寫信規則",
         "p": [
-          "Moss’s Club house 能夠運作，是因為大家善待陌生人。寫信或回信時，你同意不做以下事情："
+          "默思明能夠運作，是因為大家善待陌生人。寫信或回信時，你同意不做以下事情："
         ],
         "list": [
           "騷擾、威脅、侮辱或羞辱任何人，或慫恿任何人傷害自己或他人；",
@@ -213,10 +214,10 @@
     "date": "2026年11月16日"
   },
   "privacy": {
-    "title": "隱私權政策 · Moss’s Club house",
-    "description": "Moss’s Club house 如何處理你的資料：你的帳戶、信件與回信、大概位置、AI 審核與翻譯、通知，以及你的選擇。",
-    "h1": "Moss’s Club house 隱私權政策",
-    "intro": "Moss’s Club house（以下簡稱「App」）由獨立開發者 Jongmin Lee 在 JML.Studio（以下簡稱「我們」）製作。本政策說明 App 使用哪些資訊、為什麼使用、誰協助我們處理這些資訊，以及我們保留多久。",
+    "title": "隱私權政策 ·默思明",
+    "description": "默思明如何處理你的資料：你的帳戶、信件與回信、大概位置、AI 審核與翻譯、通知，以及你的選擇。",
+    "h1": "默思明隱私權政策",
+    "intro": "默思明：Moss的俱樂部（以下簡稱「App」）由獨立開發者 Jongmin Lee 在 JML.Studio（以下簡稱「我們」）製作。本政策說明 App 使用哪些資訊、為什麼使用、誰協助我們處理這些資訊，以及我們保留多久。",
     "summaryTitle": "摘要",
     "summary": [
       "其他使用者永遠看不到你的姓名或電子郵件，只能看到你的信和一個大概的地區。",

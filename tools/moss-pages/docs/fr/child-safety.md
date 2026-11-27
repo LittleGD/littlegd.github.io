@@ -1,8 +1,8 @@
-# Normes de sécurité des enfants de Moss’s Club house
+# Normes de sécurité des enfants de Mossoming
 
 Date d’entrée en vigueur : 9 novembre 2026
 
-Voici les normes que Moss’s Club house (l’« application ») applique pour prévenir les abus et l’exploitation sexuels des enfants (CSAE). L’application est exploitée par Jongmin Lee, développeur indépendant chez JML.Studio (« nous »).
+Voici les normes que Mossoming : le club de Moss (l’« application ») applique pour prévenir les abus et l’exploitation sexuels des enfants (CSAE). L’application est exploitée par Jongmin Lee, développeur indépendant chez JML.Studio (« nous »).
 
 ## 1. Nos principes
 

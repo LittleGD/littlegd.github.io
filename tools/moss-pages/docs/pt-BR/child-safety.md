@@ -1,8 +1,8 @@
-# Padrões de Segurança Infantil do Moss’s Club house
+# Padrões de Segurança Infantil do Mossoming
 
 Data de vigência: 9 de novembro de 2026
 
-Estes são os padrões que o Moss’s Club house (o "app") segue para prevenir o abuso e a exploração sexual infantil (CSAE). O app é mantido por Jongmin Lee, desenvolvedor independente da JML.Studio ("nós").
+Estes são os padrões que o Mossoming: o clube do Moss (o "app") segue para prevenir o abuso e a exploração sexual infantil (CSAE). O app é mantido por Jongmin Lee, desenvolvedor independente da JML.Studio ("nós").
 
 ## 1. Nossos princípios
 

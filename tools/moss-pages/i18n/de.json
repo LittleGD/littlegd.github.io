@@ -7,15 +7,16 @@
     "terms": "Nutzungsbedingungen",
     "privacy": "Datenschutzerklärung",
     "childSafety": "Kindersicherheit",
-    "home": "Moss’s Club house",
+    "home": "Mossoming",
     "studio": "JML.Studio",
     "soon": "Bald für iPhone und Android",
     "effective": "Gültig ab: {date}",
-    "date": "1. November 2026"
+    "date": "1. November 2026",
+    "appName": "Mossoming: Moss’ Clubhaus"
   },
   "landing": {
-    "title": "Moss’s Club house · Anonyme Briefe, die Moss überbringt",
-    "description": "Schreib eine Sorge auf einer Schreibmaschine auf. Moss bringt sie in eine andere Stadt, und ein Fremder schreibt dir zurück. Jeder Brief stammt von einem Menschen. Kostenlos für iPhone und Android.",
+    "title": "Mossoming: Moss’ Clubhaus · Anonyme Briefe, die Moss überbringt",
+    "description": "Jeden Tag mit Moss aufblühen. Schreib eine Sorge auf einer Schreibmaschine auf. Moss bringt sie in eine andere Stadt, und ein Fremder schreibt dir zurück. Jeder Brief stammt von einem Menschen. Kostenlos für iPhone und Android.",
     "h1": "Schreib eine Sorge auf.<br> Moss überbringt sie.",
     "lede": "Jemand in einer anderen Stadt liest sie und schreibt dir zurück.",
     "artAlt": "Moss, ein Gartenzwerg mit roter Zipfelmütze und weißem Bart",
@@ -43,17 +44,17 @@
     "safety": "Melde oder blockiere einen Brief direkt im Brief. Wenn du in Gefahr bist, warte nicht auf eine Antwort. Ruf jetzt den Notruf deines Landes an."
   },
   "support": {
-    "title": "Hilfe · Moss’s Club house",
-    "description": "Hilfe zu Moss’s Club house: Kontakt, Briefe und Antworten, Melden und Blockieren und das Löschen deines Kontos.",
-    "h1": "Hilfe zu Moss’s Club house",
+    "title": "Hilfe · Mossoming",
+    "description": "Hilfe zu Mossoming: Kontakt, Briefe und Antworten, Melden und Blockieren und das Löschen deines Kontos.",
+    "h1": "Hilfe zu Mossoming",
     "lede": "Fragen, oder funktioniert etwas nicht? Schreib uns.",
     "contactTitle": "Kontakt",
     "contactBody": "Wir prüfen und bearbeiten Anfragen aus der App einmal pro Woche. Nenn uns dein Handymodell, die Version des Betriebssystems und was auf welchem Bildschirm passiert ist, dann können wir schneller helfen. Du kannst in jeder Sprache schreiben. Bitte füge nicht den Text eines fremden Briefs ein. Sicherheitsmeldungen werden getrennt bearbeitet.",
-    "subject": "Moss’s Club house",
+    "subject": "Mossoming",
     "reportTitle": "Einen Brief melden",
     "reportBody": "Um einen Brief oder eine Antwort zu melden, öffne sie in der App und tippe auf Brief melden. Der Grund und der Inhalt, wie du ihn gesehen hast, erreichen das Betreiberteam vertraulich. Du musst nichts kopieren. Du kannst auch auf Absender blockieren tippen, dann tauschst du mit dieser Person keine Briefe mehr aus.",
     "dangerTitle": "Wenn du in Gefahr bist",
-    "dangerBody": "Moss’s Club house kann nicht auf Notfälle reagieren. Wenn du oder jemand anderes in unmittelbarer Gefahr sein könnte, wende dich jetzt an den örtlichen Notruf oder an jemanden in der Nähe. Warte nicht auf die Antwort auf einen Brief.",
+    "dangerBody": "Mossoming kann nicht auf Notfälle reagieren. Wenn du oder jemand anderes in unmittelbarer Gefahr sein könnte, wende dich jetzt an den örtlichen Notruf oder an jemanden in der Nähe. Warte nicht auf die Antwort auf einen Brief.",
     "faq": [
       {
         "q": "Brauche ich ein Konto?",
@@ -101,10 +102,10 @@
     ]
   },
   "terms": {
-    "title": "Nutzungsbedingungen · Moss’s Club house",
-    "description": "Die Regeln für die Nutzung von Moss’s Club house: wer es nutzen darf, was Briefe enthalten dürfen, Meldungen, KI-Prüfung und dein Konto.",
-    "h1": "Nutzungsbedingungen von Moss’s Club house",
-    "intro": "Moss’s Club house (die „App“) wird von Jongmin Lee entwickelt, einem unabhängigen Entwickler bei JML.Studio („wir“). Indem du ein Konto erstellst oder die App nutzt, stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, nutze die App bitte nicht.",
+    "title": "Nutzungsbedingungen · Mossoming",
+    "description": "Die Regeln für die Nutzung von Mossoming: wer es nutzen darf, was Briefe enthalten dürfen, Meldungen, KI-Prüfung und dein Konto.",
+    "h1": "Nutzungsbedingungen von Mossoming",
+    "intro": "Mossoming: Moss’ Clubhaus (die „App“) wird von Jongmin Lee entwickelt, einem unabhängigen Entwickler bei JML.Studio („wir“). Indem du ein Konto erstellst oder die App nutzt, stimmst du diesen Bedingungen zu. Wenn du nicht zustimmst, nutze die App bitte nicht.",
     "sections": [
       {
         "h": "1. Was die App ist",
@@ -128,7 +129,7 @@
       {
         "h": "4. Regeln für Briefe",
         "p": [
-          "Moss’s Club house funktioniert, weil Menschen zu Fremden freundlich sind. Wenn du einen Brief oder eine Antwort schreibst, stimmst du zu, Folgendes nicht zu tun:"
+          "Mossoming funktioniert, weil Menschen zu Fremden freundlich sind. Wenn du einen Brief oder eine Antwort schreibst, stimmst du zu, Folgendes nicht zu tun:"
         ],
         "list": [
           "jemanden zu belästigen, zu bedrohen, zu beleidigen oder zu beschämen oder jemanden dazu zu ermutigen, sich selbst oder anderen etwas anzutun;",
@@ -213,10 +214,10 @@
     "date": "16. November 2026"
   },
   "privacy": {
-    "title": "Datenschutzerklärung · Moss’s Club house",
-    "description": "Wie Moss’s Club house mit deinen Daten umgeht: dein Konto, Briefe und Antworten, ungefährer Standort, KI-Prüfung und Übersetzung, Mitteilungen und deine Wahlmöglichkeiten.",
-    "h1": "Datenschutzerklärung von Moss’s Club house",
-    "intro": "Moss’s Club house (die „App“) wird von Jongmin Lee entwickelt, einem unabhängigen Entwickler bei JML.Studio („wir“). Diese Erklärung beschreibt, welche Informationen die App verwendet, warum, wer uns bei der Verarbeitung hilft und wie lange wir sie aufbewahren.",
+    "title": "Datenschutzerklärung · Mossoming",
+    "description": "Wie Mossoming mit deinen Daten umgeht: dein Konto, Briefe und Antworten, ungefährer Standort, KI-Prüfung und Übersetzung, Mitteilungen und deine Wahlmöglichkeiten.",
+    "h1": "Datenschutzerklärung von Mossoming",
+    "intro": "Mossoming: Moss’ Clubhaus (die „App“) wird von Jongmin Lee entwickelt, einem unabhängigen Entwickler bei JML.Studio („wir“). Diese Erklärung beschreibt, welche Informationen die App verwendet, warum, wer uns bei der Verarbeitung hilft und wie lange wir sie aufbewahren.",
     "summaryTitle": "Kurz gesagt",
     "summary": [
       "Andere Nutzer sehen nie deinen Namen oder deine E-Mail-Adresse. Sie sehen deinen Brief und eine ungefähre Region.",

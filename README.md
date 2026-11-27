@@ -34,7 +34,7 @@
 - GA4 향상된 측정은 페이지 조회, 스크롤, 외부 링크 클릭 등을 측정합니다. 앱 자체의 분석 설정과는 별개이며, 웹 태그를 중복 삽입하지 않습니다.
 - `main` 변경으로 GitHub Pages가 배포된 뒤 실제 사이트에 방문하고 GA4 실시간 보고서에서 수신을 확인합니다.
 
-## Moss’s Club house 페이지
+## Mossoming (모스밍) 페이지
 
 - `/moss/`에 소개·지원·이용약관·개인정보 처리방침·아동 안전 기준·계정 삭제 안내가 9개 언어(en, es, pt-BR, fr, de, ko, ja, zh-Hans, zh-Hant)로 있습니다. 언어마다 고정 주소(`/moss/ko/privacy/` 등)이고 `?lang=`으로만 바뀝니다.
 - HTML은 손으로 고치지 않습니다. 문구는 `tools/moss-pages/i18n/<언어>.json`, 틀은 `tools/moss-pages/build.py`에서 고친 뒤 저장소 루트에서 `python3 tools/moss-pages/build.py .`로 다시 만듭니다. 모든 언어 파일은 `en.json`과 같은 키 구조를 유지합니다.
