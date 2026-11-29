@@ -10,6 +10,8 @@
     "home": "모스밍",
     "studio": "JML.Studio",
     "soon": "곧 iPhone과 Android에 나와요",
+    "soonIos": "곧 iPhone에도 나와요",
+    "soonAndroid": "곧 Android에도 나와요",
     "effective": "시행일: {date}",
     "date": "2026년 11월 1일",
     "appName": "모스밍: 모스의 클럽하우스"

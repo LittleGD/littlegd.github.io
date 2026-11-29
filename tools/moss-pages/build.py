@@ -12,8 +12,8 @@ DOCS = pathlib.Path(__file__).parent / 'docs'
 BASE = 'https://littlegd.github.io'
 EMAIL = 'jmjplearner@gmail.com'
 AGE = 14  # minimum age in terms and privacy; the app does not ask it at sign-up
-STORE_IOS = ''      # App Store URL once published
-STORE_ANDROID = ''  # Google Play URL once published
+STORE_IOS = ''      # App Store URL once published: https://apps.apple.com/app/id6832868659
+STORE_ANDROID = 'https://play.google.com/store/apps/details?id=com.littlegd.mossclubhouse'  # public since 2026-11-28
 APP_STORE_ID = '6832868659'  # Safari's app banner on the landing pages
 # moss/assets/shots/<lang>/0N.webp (480 wide) and moss/assets/og/<lang>.jpg (1200x630)
 # are static files made from the store screenshots; <lang> is the slug, 'en' for English.
@@ -98,6 +98,7 @@ def head(t, code, slug, lang, locale, page, title, desc, all_t):
             'applicationCategory': 'LifestyleApplication',
             'operatingSystem': 'iOS, Android',
             'inLanguage': [l for _, _, l, _ in LANGS],
+            **({'downloadUrl': [u for u in (STORE_IOS, STORE_ANDROID) if u]} if STORE_IOS or STORE_ANDROID else {}),
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
             'author': {'@type': 'Person', 'name': 'Jongmin Lee'},
         }, ensure_ascii=False, indent=2) + '\n</script>'
@@ -168,12 +169,16 @@ def slug_of(code):
 
 
 def stores(t):
+    # A store button for each published store; while only one is out, the other platform keeps a "coming soon" pill.
     if STORE_IOS or STORE_ANDROID:
         links = ''
         if STORE_IOS:
             links += f'<a class="store" href="{STORE_IOS}" target="_blank" rel="noopener">App Store</a>'
         if STORE_ANDROID:
             links += f'<a class="store" href="{STORE_ANDROID}" target="_blank" rel="noopener">Google Play</a>'
+        if not (STORE_IOS and STORE_ANDROID):
+            later = t['common']['soonAndroid' if STORE_IOS else 'soonIos']
+            links += f'<p class="soon"><span class="dot" aria-hidden="true"></span>{esc(later)}</p>'
         return f'<div class="stores">{links}</div>'
     return f'<p class="soon"><span class="dot" aria-hidden="true"></span>{esc(t["common"]["soon"])}</p>'
 
