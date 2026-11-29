@@ -56,13 +56,17 @@ p{text-wrap:pretty}
 .portrait img{border-radius:2px}
 .label{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 :lang(ko) .label,:lang(ja) .label,:lang(zh-Hans) .label,:lang(zh-Hant) .label{letter-spacing:0;font-size:.9rem}
-.how{padding-block:2.5rem 1rem}
-.how .label{margin-bottom:1.5rem}
+.how,.more{padding-block:2.5rem 1rem}
+.how .label,.more .label{margin-bottom:1.5rem}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;margin:0;padding:0;list-style:none}
 .steps li{padding-top:1.25rem;border-top:1px solid var(--ink)}
 .num{display:block;margin-bottom:.75rem;font-family:var(--type);font-size:.95rem;color:var(--hat)}
 .steps h3{font-size:1.25rem;margin-bottom:.4rem}
 .steps p{color:var(--muted)}
+.shots{display:flex;gap:1.5rem;margin-block:2.5rem 0;padding:0 0 2.75rem;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+.shots li{flex:0 0 min(13.5rem,58vw);scroll-snap-align:center}
+.shots li:first-child{margin-left:auto}.shots li:last-child{margin-right:auto}
+.shots img{width:100%;border-radius:1rem;box-shadow:var(--shadow)}
 .road{position:relative;height:9rem;overflow:hidden;border-bottom:2px dashed var(--rule)}
 .walker{position:absolute;bottom:0;left:0;width:61px;height:132px;background:url(/moss/assets/moss-walk.webp) 0 0/1159px 132px no-repeat}
 @media (prefers-reduced-motion:no-preference){

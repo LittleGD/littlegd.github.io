@@ -14,6 +14,11 @@ EMAIL = 'jmjplearner@gmail.com'
 AGE = 14  # minimum age in terms and privacy; the app does not ask it at sign-up
 STORE_IOS = ''      # App Store URL once published
 STORE_ANDROID = ''  # Google Play URL once published
+APP_STORE_ID = '6832868659'  # Safari's app banner on the landing pages
+# moss/assets/shots/<lang>/0N.webp (480 wide) and moss/assets/og/<lang>.jpg (1200x630)
+# are static files made from the store screenshots; <lang> is the slug, 'en' for English.
+SHOTS = ('01', '02', '06', '07')
+SHOT_W, SHOT_H = 480, 1043
 
 # code, url slug, html lang, og locale
 LANGS = [
@@ -32,6 +37,14 @@ PAGES = ['', 'support/', 'terms/', 'privacy/', 'child-safety/', 'account-deletio
 
 def path(slug, page):
     return '/moss/' + (slug + '/' if slug else '') + page
+
+
+def asset_lang(slug):
+    return slug or 'en'
+
+
+def shot_urls(slug):
+    return [f'/moss/assets/shots/{asset_lang(slug)}/{n}.webp' for n in SHOTS]
 
 
 def esc(s):
@@ -80,12 +93,15 @@ def head(t, code, slug, lang, locale, page, title, desc, all_t):
             'description': desc,
             'url': url,
             'image': BASE + '/assets/moss-icon-512.png',
-            'applicationCategory': 'SocialNetworkingApplication',
+            'screenshot': [BASE + u for u in shot_urls(slug)],
+            'featureList': t['landing']['featureList'],
+            'applicationCategory': 'LifestyleApplication',
             'operatingSystem': 'iOS, Android',
             'inLanguage': [l for _, _, l, _ in LANGS],
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
             'author': {'@type': 'Person', 'name': 'Jongmin Lee'},
         }, ensure_ascii=False, indent=2) + '\n</script>'
+    banner = f'\n<meta name="apple-itunes-app" content="app-id={APP_STORE_ID}">' if page == '' else ''
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -94,7 +110,7 @@ def head(t, code, slug, lang, locale, page, title, desc, all_t):
 {REDIRECT % (json.dumps(code), json.dumps(urls))}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="author" content="Jongmin Lee">
+<meta name="author" content="Jongmin Lee">{banner}
 <link rel="canonical" href="{url}">
 {alts}
 <link rel="alternate" hreflang="x-default" href="{BASE}{path('', page)}">
@@ -108,11 +124,11 @@ def head(t, code, slug, lang, locale, page, title, desc, all_t):
 {loc_alt}
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{BASE}/assets/moss-icon-512.png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta property="og:image:alt" content="{esc(t['landing']['artAlt'])}">
-<meta name="twitter:card" content="summary">{ld}
+<meta property="og:image" content="{BASE}/moss/assets/og/{asset_lang(slug)}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{esc(t['landing']['ogAlt'])}">
+<meta name="twitter:card" content="summary_large_image">{ld}
 <link rel="icon" type="image/png" href="/assets/moss-icon-512.png">
 <link rel="apple-touch-icon" href="/moss/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/moss/moss.css">
@@ -162,8 +178,11 @@ def stores(t):
     return f'<p class="soon"><span class="dot" aria-hidden="true"></span>{esc(t["common"]["soon"])}</p>'
 
 
-def landing(t):
+def landing(t, slug):
     L = t['landing']
+    more = ''.join(f'<li><h3>{esc(m["t"])}</h3><p>{esc(m["b"])}</p></li>' for m in L['more'])
+    shots = ''.join(f'<li><img src="{u}" width="{SHOT_W}" height="{SHOT_H}" alt="{esc(a)}" loading="lazy" decoding="async"></li>'
+                    for u, a in zip(shot_urls(slug), L['shots']))
     steps = ''.join(f'<li><span class="num" aria-hidden="true">{i:02d}</span><h3>{esc(s["t"])}</h3><p>{esc(s["b"])}</p></li>' for i, s in enumerate(L['steps'], 1))
     facts = ''.join(f'<li>{esc(f)}</li>' for f in L['facts'])
     return f'''<main id="main">
@@ -179,6 +198,11 @@ def landing(t):
   <h2 id="how-title" class="label">{esc(L['howTitle'])}</h2>
   <ol class="steps" role="list">{steps}</ol>
  </section>
+ <section class="more wrap" aria-labelledby="more-title">
+  <h2 id="more-title" class="label">{esc(L['moreTitle'])}</h2>
+  <ul class="steps" role="list">{more}</ul>
+ </section>
+ <ul class="shots wrap" role="list" tabindex="0" aria-label="{esc(L['shotsLabel'])}">{shots}</ul>
  <div class="road" aria-hidden="true"><span class="walker"></span></div>
  <section class="facts wrap" aria-labelledby="facts-title">
   <div class="letter">
@@ -289,7 +313,7 @@ def main():
         t = all_t[code]
         for page in PAGES:
             if page == '':
-                title, desc, body = t['landing']['title'], t['landing']['description'], landing(t)
+                title, desc, body = t['landing']['title'], t['landing']['description'], landing(t, slug)
             elif page == 'support/':
                 title, desc, body = t['support']['title'], t['support']['description'], support(t, code)
             elif page == 'terms/':

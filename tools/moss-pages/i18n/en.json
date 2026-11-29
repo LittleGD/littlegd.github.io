@@ -35,6 +35,36 @@
         "b": "Someone picks your letter and writes back. You can send a thank-you."
       }
     ],
+    "moreTitle": "Also in the app",
+    "more": [
+      {
+        "t": "Thought Notes",
+        "b": "Write a line or two a day, and get an AI reply from Moss only when you ask."
+      },
+      {
+        "t": "Focus with Moss",
+        "b": "Start a focus timer and work alongside Moss."
+      },
+      {
+        "t": "Outfits and the globe",
+        "b": "Kind letters earn sparks for boxes of outfits, and a globe tracks your letter’s route."
+      }
+    ],
+    "shotsLabel": "App screenshots",
+    "shots": [
+      "Moss carries your letters",
+      "Type a worry on the typewriter",
+      "A line a day in your Thought Notes",
+      "Focus alongside Moss"
+    ],
+    "ogAlt": "Three Mossoming screens: Moss in his room, a worry typed on the typewriter, and a letter’s route on the globe",
+    "featureList": [
+      "Anonymous worry letters, one a day",
+      "A stranger can reply once",
+      "Thought Notes with optional AI replies",
+      "Focus timer with Moss",
+      "Outfits for Moss and a globe that tracks your letter"
+    ],
     "factsTitle": "Good to know",
     "facts": [
       "People write every letter. AI checks and translates them, asks questions in letters to your future self, and drafts a journal note or a sharing draft only when you ask. It never writes a letter for you.",

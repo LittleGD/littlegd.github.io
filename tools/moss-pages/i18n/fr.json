@@ -35,6 +35,36 @@
         "b": "Quelqu’un choisit votre lettre et vous répond. Vous pouvez envoyer un remerciement."
       }
     ],
+    "moreTitle": "Aussi dans l’app",
+    "more": [
+      {
+        "t": "Carnet de pensées",
+        "b": "Écrivez une ou deux lignes par jour, et Moss vous répond avec l’IA seulement si vous le demandez."
+      },
+      {
+        "t": "Se concentrer avec Moss",
+        "b": "Lancez le minuteur de concentration et travaillez en compagnie de Moss."
+      },
+      {
+        "t": "Tenues et globe",
+        "b": "Les lettres bienveillantes rapportent des étincelles pour ouvrir des coffrets de tenues pour Moss, et un globe montre le trajet de votre lettre."
+      }
+    ],
+    "shotsLabel": "Captures d’écran de l’app",
+    "shots": [
+      "Moss porte vos lettres",
+      "Confiez un souci à la machine à écrire",
+      "Une ligne par jour dans votre carnet de pensées",
+      "Concentrez-vous avec Moss"
+    ],
+    "ogAlt": "Trois écrans de Mossoming : Moss dans sa chambre, un souci tapé à la machine et le trajet d’une lettre sur le globe",
+    "featureList": [
+      "Lettres anonymes de soucis, une par jour",
+      "Un inconnu peut répondre une fois",
+      "Carnet de pensées avec réponses de l’IA sur demande",
+      "Minuteur de concentration avec Moss",
+      "Tenues pour Moss et un globe pour suivre votre lettre"
+    ],
     "factsTitle": "À savoir",
     "facts": [
       "Chaque lettre est écrite par une personne. L’IA les vérifie et les traduit, pose des questions dans les lettres à votre futur vous, et rédige une note de journal ou un brouillon à partager seulement si vous le demandez. Elle n’écrit jamais une lettre à votre place.",

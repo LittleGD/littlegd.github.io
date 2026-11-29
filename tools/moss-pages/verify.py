@@ -130,6 +130,11 @@ def check(locales=LOCALES):
             assert not AGE_GROUP.search(re.sub(r'<[^>]+>', ' ', output)), (locale, page, 'stale 18/19 age group')
             for fragment in fragments:
                 assert fragment in output or html.escape(fragment, quote=True) in output, (locale, page, fragment)
+            assert ('name="apple-itunes-app"' in output) == (page == 'landing'), (locale, page, 'app banner on landing only')
+            images = re.findall(r'https://littlegd\.github\.io(/moss/assets/og/[\w-]+\.jpg)', output)
+            if page == 'landing':
+                images += re.findall(r'src="(/moss/assets/shots/[\w-]+/\d+\.webp)"', output)
+            assert images and all((ROOT / i.lstrip('/')).is_file() for i in images), (locale, page, 'missing preview or screenshot file')
     assert len(list((ROOT / 'moss').glob('**/index.html'))) == 54
     print(f'PASS ({", ".join(locales)}): locale structure, effective date, rewards 2/20/50/20/8%, '
           'no age group, optional ads (iOS ATT allowed: personalized (G); otherwise and Android: non-personalized up to (T)), '

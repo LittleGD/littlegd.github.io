@@ -35,6 +35,36 @@
         "b": "Alguien elige tu carta y te responde. Puedes enviar un agradecimiento."
       }
     ],
+    "moreTitle": "También en la app",
+    "more": [
+      {
+        "t": "Cuaderno de pensamientos",
+        "b": "Escribe una o dos líneas al día y recibe una respuesta de Moss con IA solo cuando la pidas."
+      },
+      {
+        "t": "Concéntrate con Moss",
+        "b": "Pon el temporizador de concentración y trabaja junto a Moss."
+      },
+      {
+        "t": "Atuendos y globo",
+        "b": "Las cartas amables dan chispas para abrir cajas con atuendos para Moss, y un globo muestra la ruta de tu carta."
+      }
+    ],
+    "shotsLabel": "Capturas de la app",
+    "shots": [
+      "Moss lleva tus cartas",
+      "Escribe a máquina lo que te preocupa",
+      "Una línea al día en tu cuaderno de pensamientos",
+      "Concéntrate junto a Moss"
+    ],
+    "ogAlt": "Tres pantallas de Mossoming: Moss en su habitación, una preocupación escrita a máquina y la ruta de una carta en el globo",
+    "featureList": [
+      "Cartas anónimas de preocupaciones, una al día",
+      "Un desconocido puede responder una vez",
+      "Cuaderno de pensamientos con respuestas de IA opcionales",
+      "Temporizador de concentración con Moss",
+      "Atuendos para Moss y un globo con la ruta de tu carta"
+    ],
     "factsTitle": "Conviene saber",
     "facts": [
       "Cada carta la escribe una persona. La IA las revisa y las traduce, hace preguntas en las cartas a tu yo del futuro y prepara una nota de diario o un borrador para compartir solo cuando lo pides. Nunca escribe una carta por ti.",

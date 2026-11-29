@@ -35,6 +35,36 @@
         "b": "Jemand wählt deinen Brief aus und antwortet. Du kannst ein Danke schicken."
       }
     ],
+    "moreTitle": "Außerdem in der App",
+    "more": [
+      {
+        "t": "Gedankennotizen",
+        "b": "Schreib jeden Tag ein, zwei Zeilen und bekomm nur auf Wunsch eine KI-Antwort von Moss."
+      },
+      {
+        "t": "Fokus mit Moss",
+        "b": "Starte den Fokus-Timer und konzentrier dich gemeinsam mit Moss."
+      },
+      {
+        "t": "Outfits und Globus",
+        "b": "Freundliche Briefe bringen Funken für Boxen mit Outfits für Moss, und ein Globus zeigt den Weg deines Briefs."
+      }
+    ],
+    "shotsLabel": "Screenshots der App",
+    "shots": [
+      "Moss bringt deine Briefe",
+      "Tipp deine Sorge in die Schreibmaschine",
+      "Eine Zeile am Tag in deinen Gedankennotizen",
+      "Bleib mit Moss im Fokus"
+    ],
+    "ogAlt": "Drei Bildschirme aus Mossoming: Moss in seinem Zimmer, eine Sorge auf der Schreibmaschine und der Weg eines Briefs auf dem Globus",
+    "featureList": [
+      "Anonyme Sorgenbriefe, einer pro Tag",
+      "Ein Fremder kann einmal antworten",
+      "Gedankennotizen mit KI-Antworten auf Wunsch",
+      "Fokus-Timer mit Moss",
+      "Outfits für Moss und ein Globus mit dem Weg deines Briefs"
+    ],
     "factsTitle": "Gut zu wissen",
     "facts": [
       "Jeden Brief schreibt ein Mensch. KI prüft und übersetzt die Briefe, stellt in Briefen an dein zukünftiges Ich Fragen und entwirft eine Tagebuchnotiz oder einen Entwurf zum Teilen nur, wenn du darum bittest. Sie schreibt nie einen Brief für dich.",
