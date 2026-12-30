@@ -1,6 +1,6 @@
 # Normes de sécurité des enfants de Mossoming
 
-Date d’entrée en vigueur : 27 novembre 2026
+Date d’entrée en vigueur : 30 décembre 2026
 
 Voici les normes que Mossoming : le club de Moss (l’« application ») applique pour prévenir les abus et l’exploitation sexuels des enfants (CSAE). L’application est exploitée par Jongmin Lee, développeur indépendant chez JML.Studio (« nous »).
 
@@ -27,7 +27,7 @@ Parler d’un préjudice que vous avez subi n’est pas une infraction. Nous con
 
 - **Ni photos ni fichiers.** Les lettres sont uniquement textuelles. Il est impossible d’envoyer des photos, des vidéos, des fichiers ou des enregistrements audio.
 - **Pas de salons de discussion.** Chaque lettre de souci ne peut recevoir qu’une seule réponse, et il n’existe ensuite ni conversation suivie ni messagerie privée.
-- **Pas d’identités.** Les autres utilisateurs ne voient jamais votre nom, votre adresse e-mail ni votre photo de profil. Ils ne voient que votre lettre et le nom d’une région étendue. L’application ne conserve pas le nom ni la photo envoyés par votre fournisseur de connexion.
+- **Pas d’identités.** Les autres utilisateurs ne voient jamais votre nom, votre adresse e-mail ni votre photo de profil. Ils ne voient que votre lettre, la date à laquelle vous l’avez écrite et le nom d’une région étendue. L’application ne conserve pas le nom ni la photo envoyés par votre fournisseur de connexion.
 - **Vérification automatique avant livraison.** Chaque lettre passe par une vérification automatique avant d’être livrée. L’exploitation et les menaces directes ne sont pas livrées, et les lettres qui exposent des coordonnées sont renvoyées pour modification. Les lettres d’encouragement contenant du contenu sexuel, des coordonnées ou des liens ne sont pas non plus livrées. Les lettres difficiles à évaluer sont retenues, et notre administrateur les examine directement.
 - Dès 14 ans, tout le monde partage un même circuit de lettres de souci, de réponses et de lettres d’encouragement. Une lettre peut venir d’un adulte ou d’un adolescent. Nous ne demandons de publicités que si vous choisissez d’en regarder une et que les contrôles régionaux de confidentialité de Google le permettent. Sur iOS avec le suivi autorisé, nous demandons des publicités personnalisées tout public (G) ; sinon, et sur Android, des publicités non personnalisées classées jusqu’au niveau adolescents (T).
 

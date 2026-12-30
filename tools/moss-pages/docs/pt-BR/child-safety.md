@@ -1,6 +1,6 @@
 # Padrões de Segurança Infantil do Mossoming
 
-Data de vigência: 27 de novembro de 2026
+Data de vigência: 30 de dezembro de 2026
 
 Estes são os padrões que o Mossoming: o clube do Moss (o "app") segue para prevenir o abuso e a exploração sexual infantil (CSAE). O app é mantido por Jongmin Lee, desenvolvedor independente da JML.Studio ("nós").
 
@@ -27,7 +27,7 @@ Falar sobre um mal que você sofreu não é uma violação. Tratamos as cartas q
 
 - **Sem fotos nem arquivos.** As cartas são só texto. Não é possível enviar fotos, vídeos, arquivos ou áudios.
 - **Sem salas de conversa.** Cada carta sobre preocupações pode receber apenas uma resposta, e depois disso não há conversa contínua nem mensagens privadas.
-- **Sem identidades.** Outros usuários nunca veem seu nome, seu e-mail ou sua foto de perfil. Eles veem apenas sua carta e o nome de uma região ampla. O app não guarda o nome nem a foto enviados pelo seu provedor de login.
+- **Sem identidades.** Outros usuários nunca veem seu nome, seu e-mail ou sua foto de perfil. Eles veem apenas sua carta, a data em que você a escreveu e o nome de uma região ampla. O app não guarda o nome nem a foto enviados pelo seu provedor de login.
 - **Análise automática antes da entrega.** Todas as cartas passam por uma análise automática antes da entrega. Exploração e ameaças diretas não são entregues, e cartas com contatos expostos são devolvidas para ajustes. Cartas de ânimo com conteúdo sexual, contatos ou links também não são entregues. Cartas difíceis de avaliar ficam retidas, e nosso administrador as verifica diretamente.
 - A partir dos 14 anos, todos trocam cartas sobre preocupações, respostas e cartas de ânimo na mesma rede. Uma carta pode vir de uma pessoa adulta ou adolescente. Só solicitamos anúncios quando você escolhe assistir a um e os controles regionais de privacidade do Google permitem o pedido. No iOS com o rastreamento permitido, solicitamos anúncios personalizados para o público geral (G); caso contrário, e no Android, anúncios não personalizados classificados até adolescentes (T).
 

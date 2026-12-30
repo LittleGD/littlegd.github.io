@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify localized rewarded-shop policy coverage and the generated pages."""
+"""Verify policy disclosures and generated pages for every Mossoming locale."""
 import html
 import json
 import re
@@ -8,7 +8,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LOCALES = ('en', 'es', 'pt-BR', 'fr', 'de', 'ko', 'ja', 'zh-Hans', 'zh-Hant')
-PAGES = {'landing': '', 'support': 'support', 'terms': 'terms', 'privacy': 'privacy'}
+PAGES = {'landing': '', 'support': 'support', 'terms': 'terms', 'privacy': 'privacy', 'safety': 'child-safety'}
+# Visible writing date, screen error counts, on-device reply history.
+DISCLOSURES = {
+    'en': ('the date you wrote it', 'screen error', 'recently opened replies'),
+    'de': ('das Datum, an dem du ihn geschrieben hast', 'Bildschirmfehler', 'geöffneter Antworten'),
+    'es': ('la fecha en que la escribiste', 'errores de pantalla', 'respuestas que abriste'),
+    'fr': ('la date à laquelle vous l’avez écrite', 'erreurs d’écran', 'réponses ouvertes'),
+    'pt-BR': ('a data em que você a escreveu', 'erros de tela', 'respostas abertas'),
+    'ko': ('쓴 날짜', '화면 오류', '최근에 연 답장'),
+    'ja': ('書いた日付', '画面のエラー', '最近開いた返信'),
+    'zh-Hans': ('写信日期', '页面错误', '最近打开的回信'),
+    'zh-Hant': ('寫信日期', '頁面錯誤', '最近開啟的回信'),
+}
 STALE = re.compile(
     r'\bno (?:third-party )?ads\b|\bad.free\b|without (?:analytics or )?advertising SDKs|'
     r'\bsin anuncios\b|\bsem anúncios\b|\bsans publicité\b|ohne Werbung|keine Werbung|'
@@ -91,13 +103,21 @@ def check(locales=LOCALES):
             assert not STALE.search(text), (locale, text)
         privacy, terms, support = (doc[key] for key in ('privacy', 'terms', 'support'))
         sections = privacy['sections']
+        date, error, history = DISCLOSURES[locale]
+        for line in (landing['facts'][1], privacy['summary'][0], sections[0]['p'][2]):
+            assert date in line, (locale, 'missing writing date', line)
+        details = next((line for line in sections[0]['p'] if error.casefold() in line.casefold()), '')
+        purpose = next((line for line in sections[2]['p'] if error.casefold() in line.casefold()), '')
+        retention = next((line for line in sections[5]['p'] if error.casefold() in line.casefold()), '')
+        assert 'IP' in details and purpose and '90' in retention, (locale, 'missing screen error disclosure')
+        assert history in sections[0]['p'][-1], (locale, 'missing reply history')
         reward = terms['sections'][6]['p'][0]
         assert re.findall(r'(\d+)\s*%', reward) == ['2', '20', '50', '20', '8'], locale
         for text in (reward, privacy['summary'][3], support['faq'][-1]['a'], sections[0]['p'][-2]):
             assert not AGE_GROUP.search(text), (locale, 'age group', text)
             assert not STALE_GLOBAL.search(text), (locale, text)
         assert re.search(r'(?<!\d)14(?!\d)', sections[7]['p'][-1]), locale
-        assert terms['date'] == privacy['date'] and re.search(r'(?<!\d)27(?!\d)', terms['date']), locale
+        assert re.search(r'(?<!\d)27(?!\d)', terms['date']), locale
         assert 'OpenAI' in sections[3]['p'][0], locale
         providers = sections[4]['list']
         assert all(marker in providers[2] for marker in ('APNs', 'FCM')), locale
@@ -105,19 +125,25 @@ def check(locales=LOCALES):
         platform = sections[4]['after'][0]
         assert all(marker in platform for marker in ('iOS', 'ATT', 'Android', 'AdServices')), locale
         assert len(sections[4]['after']) == 2, locale
-        assert len(sections[2]['p']) == 2 and len(sections[5]['p']) == 6 and len(sections[6]['p']) == 3, locale
+        assert len(sections[2]['p']) == 3 and len(sections[5]['p']) == 7 and len(sections[6]['p']) == 3, locale
         for text in (reward, support['faq'][-1]['a'], privacy['summary'][3], platform):
             assert G_RATING.search(text), (locale, 'general-audience (G) ads', text)
             assert T_RATING.search(text), (locale, 'teen (T) ads', text)
         assert NO_ADS[locale] in platform, locale
         child_safety = (Path(__file__).parent / 'docs' / locale / 'child-safety.md').read_text()
+        visibility = next((line.rsplit('**', 1)[-1] for line in child_safety.splitlines() if line.startswith('- ') and date in line), '')
+        assert re.search(r'(?<!\d)30(?!\d)', privacy['date']) and '2026' in privacy['date'], locale
+        assert privacy['date'] in child_safety.splitlines()[2], (locale, 'child safety effective date')
+        assert date in visibility, (locale, 'missing child safety writing date')
         assert not STALE_NO_ATT.search(child_safety) and G_RATING.search(child_safety) and T_RATING.search(child_safety), (locale, 'child-safety ad claim')
         base = ROOT / 'moss' / ('' if locale == 'en' else locale.lower())
         evidence = {
-            'landing': [landing['description'], landing['facts'][2]],
+            'landing': [landing['description'], landing['facts'][1], landing['facts'][2]],
+            'safety': [privacy['date'], visibility],
             'support': [support['faq'][-1]['a']],
             'terms': [terms['date'], reward],
-            'privacy': [privacy['date'], privacy['summary'][3], sections[0]['p'][-2], sections[2]['p'][-1], sections[3]['p'][0],
+            'privacy': [privacy['date'], privacy['summary'][0], sections[0]['p'][2], details, purpose, retention, sections[0]['p'][-1],
+                        privacy['summary'][3], sections[0]['p'][-2], sections[2]['p'][-1], sections[3]['p'][0],
                         providers[2], providers[3], platform, sections[2]['p'][0], sections[5]['p'][-1],
                         sections[6]['p'][1], sections[7]['p'][-1]],
         }
@@ -136,7 +162,7 @@ def check(locales=LOCALES):
                 images += re.findall(r'src="(/moss/assets/shots/[\w-]+/\d+\.webp)"', output)
             assert images and all((ROOT / i.lstrip('/')).is_file() for i in images), (locale, page, 'missing preview or screenshot file')
     assert len(list((ROOT / 'moss').glob('**/index.html'))) == 54
-    print(f'PASS ({", ".join(locales)}): locale structure, effective date, rewards 2/20/50/20/8%, '
+    print(f'PASS ({", ".join(locales)}): writing dates, screen errors, reply history, locale structure, effective date, rewards 2/20/50/20/8%, '
           'no age group, optional ads (iOS ATT allowed: personalized (G); otherwise and Android: non-personalized up to (T)), '
           'no stale no-ATT claims, AdMob and APNs/FCM coverage, no stale ad claims.')
 

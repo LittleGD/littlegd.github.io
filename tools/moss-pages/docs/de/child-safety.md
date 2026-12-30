@@ -1,6 +1,6 @@
 # Standards zur Kindersicherheit von Mossoming
 
-Gültig ab: 27. November 2026
+Gültig ab: 30. Dezember 2026
 
 Dies sind die Standards, die Mossoming: Moss’ Clubhaus (die „App“) einhält, um sexuellen Missbrauch und sexuelle Ausbeutung von Kindern (CSAE) zu verhindern. Die App wird von Jongmin Lee, einem unabhängigen Entwickler bei JML.Studio („wir“), betrieben.
 
@@ -27,7 +27,7 @@ Folgendes ist verboten. Wenn wir es feststellen, entfernen wir den Inhalt und sc
 
 - **Keine Fotos oder Dateien.** Briefe bestehen nur aus Text. Fotos, Videos, Dateien oder Audioaufnahmen können nicht gesendet werden.
 - **Keine Chatrooms.** Jeder Sorgenbrief kann nur eine Antwort erhalten, und danach gibt es weder ein fortlaufendes Gespräch noch private Nachrichten.
-- **Keine Identitäten.** Andere Nutzerinnen und Nutzer sehen nie deinen Namen, deine E-Mail-Adresse oder dein Profilfoto. Sie sehen nur deinen Brief und den Namen einer größeren Region. Die App speichert den Namen und das Foto, die dein Anmeldeanbieter sendet, nicht.
+- **Keine Identitäten.** Andere Nutzerinnen und Nutzer sehen nie deinen Namen, deine E-Mail-Adresse oder dein Profilfoto. Sie sehen nur deinen Brief, das Datum, an dem du ihn geschrieben hast, und den Namen einer größeren Region. Die App speichert den Namen und das Foto, die dein Anmeldeanbieter sendet, nicht.
 - **Automatische Prüfung vor der Zustellung.** Jeder Brief durchläuft vor der Zustellung eine automatische Prüfung. Ausbeutung und direkte Drohungen werden nicht zugestellt, und Briefe mit offengelegten Kontaktdaten werden zur Überarbeitung zurückgeschickt. Auch Mutmach-Briefe mit sexuellen Inhalten, Kontaktdaten oder Links werden nicht zugestellt. Schwer zu beurteilende Briefe werden zurückgehalten und vom Betreiber direkt geprüft.
 - Alle ab 14 Jahren tauschen Sorgenbriefe, Antworten und Mutmach-Briefe im selben Zustellkreis aus. Ein Brief kann von Erwachsenen oder Jugendlichen kommen. Wir fordern Anzeigen nur an, wenn du dich dafür entscheidest und Googles regionale Datenschutzprüfung die Anfrage erlaubt. Unter iOS mit erlaubtem Tracking fordern wir personalisierte Werbung für die Allgemeinheit (G) an, andernfalls und unter Android nicht personalisierte Werbung mit Altersfreigabe bis Jugendliche (T).
 
